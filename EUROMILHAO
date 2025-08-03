@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gerador EuroMilhões</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <h1>Gerador EuroMilhões com IA e Peso</h1>
+  <button id="gerarBtn">Gerar sequência</button>
+  <div id="sequencia"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
